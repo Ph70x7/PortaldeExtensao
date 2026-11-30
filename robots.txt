@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://portaldeextensao.netlify.app/sitemap.xml
